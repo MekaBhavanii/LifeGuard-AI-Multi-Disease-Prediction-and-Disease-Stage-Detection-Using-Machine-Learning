@@ -1,0 +1,12 @@
+age,bp,sugar,heart_rate,cholesterol,fever,cough,fatigue,weight_loss,smoking,disease
+
+28,118,90,72,170,0,0,0,0,0,Healthy
+45,130,220,88,210,0,0,1,0,0,Diabetes
+58,170,150,105,300,0,0,1,0,1,Heart Disease
+50,145,140,92,240,0,0,1,1,0,Kidney Disease
+48,138,130,85,270,1,0,1,1,0,Liver Disease
+60,150,160,98,260,1,1,1,1,1,Lung Disease
+62,180,170,110,320,1,1,1,1,1,Cancer
+35,120,95,76,180,0,0,0,0,0,Healthy
+52,165,170,102,285,1,1,1,0,1,Heart Disease
+40,135,240,90,210,0,0,1,0,0,Diabetes

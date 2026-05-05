@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LifeGuard AI</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f7ff;
+        }
+
+        .container{
+            width: 40%;
+            margin: auto;
+            margin-top: 30px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            text-align: center;
+            color: #007bff;
+        }
+
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input, select{
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #0056b3;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>LifeGuard AI</h1>
+
+    <h2>Multi Disease Prediction System</h2>
+
+    <form action="/predict" method="POST">
+
+        <label>Age</label>
+        <input type="number" name="age" required>
+
+        <label>Blood Pressure</label>
+        <input type="number" name="bp" required>
+
+        <label>Sugar Level</label>
+        <input type="number" name="sugar" required>
+
+        <label>Heart Rate</label>
+        <input type="number" name="heart_rate" required>
+
+        <label>Cholesterol</label>
+        <input type="number" name="cholesterol" required>
+
+        <label>Fever</label>
+        <select name="fever">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Cough</label>
+        <select name="cough">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Fatigue</label>
+        <select name="fatigue">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Weight Loss</label>
+        <select name="weight_loss">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Smoking</label>
+        <select name="smoking">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <button type="submit">
+            Predict Disease
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
